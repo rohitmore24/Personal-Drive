@@ -121,7 +121,3 @@ Open `http://localhost:5173`.
 - Public share links
 - Server-side search for very large libraries
 - Moving the first load to pagination
-
-## Credits
-
-Inspired by the [jsmastery-pro/storage-management](https://github.com/jsmastery-pro/storage-management) project (Next.js), rebuilt with React and Vite and extended with a different auth flow, token-based file access and a sharing function.
