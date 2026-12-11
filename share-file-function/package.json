@@ -1,0 +1,8 @@
+{
+  "name": "share-file",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "node-appwrite": "latest"
+  }
+}
