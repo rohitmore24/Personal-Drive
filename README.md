@@ -2,7 +2,6 @@
 
 A Google Drive-style file storage web app built with **React**, **Vite**, **Tailwind CSS** and **Appwrite**. Users can sign up, upload files, organise them by type, preview, download, rename, delete and share files with other users by email.
 
-> Live demo: _add your link here after deploying_
 
 ## Features
 
